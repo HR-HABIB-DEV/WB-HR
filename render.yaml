@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: hr-habib-whatsapp-pairing
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: PAIR_PASSWORD
+        sync: false
+      - key: ADMIN_USERNAME
+        value: admin
+      - key: DATA_DIR
+        value: /app/data
+      - key: PREFIX
+        value: '!'
+    disk:
+      name: hr-habib-whatsapp-session
+      mountPath: /app/data
+      sizeGB: 1
