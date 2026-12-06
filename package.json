@@ -1,6 +1,7 @@
+
 {
   "name": "hr-habib-whatsapp-bot",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "private": true,
   "description": "HR HABIB WhatsApp bot with Baileys 8-character pairing-code login",
   "main": "index.js",
@@ -15,7 +16,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "^6.7.18",
+    "@whiskeysockets/baileys": "6.7.18",
     "pino": "^9.6.0",
     "dotenv": "^16.4.7"
   },
